@@ -1,4 +1,4 @@
-package assignservice;
+package dev.bruenker.assignservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

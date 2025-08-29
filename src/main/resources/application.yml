@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: assign-service
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  datasource:
+    assign-service:
+      url: ${DB_SERVER_URL}
+      username: ${DB_USER}
+      password: ${DB_PASSWORD}
+    teslamate:
+      url: ${TESLAMATE_DB_SERVER_URL}
+      username: ${TESLAMATE_DB_USER}
+      password: ${TESLAMATE_DB_PASSWORD}
+
+google:
+  calendarId: ${GOOGLE_CALENDAR_ID}
